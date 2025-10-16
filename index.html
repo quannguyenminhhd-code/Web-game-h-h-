@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chẵn Lẻ MoMo - GameZone 🎮</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-bg">
+  <header>
+    <h1 class="glow">💥 Chẵn Lẻ MoMo 💥</h1>
+    <nav>
+      <a href="login.html" id="logoutBtn">Đăng xuất</a>
+    </nav>
+  </header>
+
+  <main class="game-box">
+    <div class="user-info">
+      👤 Xin chào, <span id="username">Người chơi</span>
+    </div>
+
+    <label>💰 Số tiền cược:</label>
+    <input type="number" id="amount" min="1000" step="1000" placeholder="Nhập số tiền...">
+
+    <div class="choices">
+      <button id="evenBtn" class="btn">Chẵn</button>
+      <button id="oddBtn" class="btn">Lẻ</button>
+    </div>
+
+    <div id="spinner" class="spinner hidden">🎲 Đang quay...</div>
+    <div id="result" class="result">Hãy nhập tiền & chọn Chẵn/Lẻ để chơi!</div>
+
+    <div id="history" class="history"></div>
+  </main>
+
+  <footer>© 2025 GameZone Studio</footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
